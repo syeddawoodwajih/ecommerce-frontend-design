@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="web-cart.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+  <header class="top-header">
+    <div class="container header-inner">
+      
+      <div class="mobile-cart-header">
+        <button class="mobile-back-btn" onclick="history.back()">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <span class="mobile-cart-title">Shopping Cart</span>
+      </div>
+
+      <div class="logo">
+        <div class="logo-box">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <span>Brand</span>
+      </div>
+
+      <div class="header-icons">
+        <div class="icon-item">
+          <i class="fa-regular fa-user"></i>
+          <span>Profile</span>
+        </div>
+        <div class="icon-item">
+          <i class="fa-regular fa-comment"></i>
+          <span>Message</span>
+        </div>
+        <div class="icon-item">
+          <i class="fa-regular fa-heart"></i>
+          <span>Orders</span>
+        </div>
+        <div class="icon-item">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>My cart</span>
+        </div>
+      </div>
+      
+    </div>
+  </header>
+
+  <section class="cart-page">
+    <div class="container">
+
+      <h1 class="cart-title">My cart (3)</h1>
+
+      <div class="cart-layout">
+
+        <div class="cart-left">
+
+          <div class="cart-item">
+            <div class="cart-product">
+              <div class="product-image">
+                <img src="./assets/10.jpg" alt="">
+              </div>
+              <div class="product-info">
+                <h3>T-shirts with multiple colors, for men and lady</h3>
+                <p>
+                  Size: medium, Color: blue, Material: Plastic <br>
+                  Seller: Artel Market
+                </p>
+                <div class="cart-actions">
+                  <button class="remove-btn">Remove</button>
+                  <button class="save-btn">Save for later</button>
+                </div>
+              </div>
+            </div>
+            <div class="cart-right-info">
+              <div class="price">$78.99</div>
+              <select>
+                <option>Qty: 9</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <div class="cart-product">
+              <div class="product-image">
+                <img src="./assets/3.jpg" alt="">
+              </div>
+              <div class="product-info">
+                <h3>T-shirts with multiple colors, for men and lady</h3>
+                <p>
+                  Size: medium, Color: blue, Material: Plastic <br>
+                  Seller: Best factory LLC
+                </p>
+                <div class="cart-actions">
+                  <button class="remove-btn">Remove</button>
+                  <button class="save-btn">Save for later</button>
+                </div>
+              </div>
+            </div>
+            <div class="cart-right-info">
+              <div class="price">$39.00</div>
+              <select>
+                <option>Qty: 3</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="cart-item no-border">
+            <div class="cart-product">
+              <div class="product-image">
+                <img src="./assets/5.jpg" alt="">
+              </div>
+              <div class="product-info">
+                <h3>T-shirts with multiple colors, for men and lady</h3>
+                <p>
+                  Size: medium, Color: blue, Material: Plastic <br>
+                  Seller: Artel Market
+                </p>
+                <div class="cart-actions">
+                  <button class="remove-btn">Remove</button>
+                  <button class="save-btn">Save for later</button>
+                </div>
+              </div>
+            </div>
+            <div class="cart-right-info">
+              <div class="price">$170.50</div>
+              <select>
+                <option>Qty: 1</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="cart-bottom">
+            <button class="back-btn">
+              <i class="fa-solid fa-arrow-left"></i>
+              Back to shop
+            </button>
+            <button class="remove-all-btn">
+              Remove all
+            </button>
+          </div>
+
+        </div>
+
+        <div class="cart-sidebar">
+
+          <div class="coupon-box">
+            <h4>Have a coupon?</h4>
+            <div class="coupon-input">
+              <input type="text" placeholder="Add coupon">
+              <button>Apply</button>
+            </div>
+          </div>
+
+          <div class="summary-box">
+            <div class="summary-row">
+              <span>Subtotal:</span>
+              <p>$1403.97</p>
+            </div>
+            <div class="summary-row">
+              <span>Discount:</span>
+              <p class="red">- $60.00</p>
+            </div>
+            <div class="summary-row border-bottom">
+              <span>Tax:</span>
+              <p class="green">+ $14.00</p>
+            </div>
+            <div class="summary-total">
+              <span>Total:</span>
+              <h3>$1357.97</h3>
+            </div>
+            <button class="checkout-btn">
+              Checkout
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="container features-row">
+      <div class="feature-box">
+        <div class="feature-icon">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <div>
+          <h4>Secure payment</h4>
+          <p>Have you ever finally just</p>
+        </div>
+      </div>
+      <div class="feature-box">
+        <div class="feature-icon">
+          <i class="fa-solid fa-message"></i>
+        </div>
+        <div>
+          <h4>Customer support</h4>
+          <p>Have you ever finally just</p>
+        </div>
+      </div>
+      <div class="feature-box">
+        <div class="feature-icon">
+          <i class="fa-solid fa-truck"></i>
+        </div>
+        <div>
+          <h4>Free delivery</h4>
+          <p>Have you ever finally just</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="saved-section">
+    <div class="container saved-wrapper">
+      <h2>Saved for later</h2>
+      <div class="saved-grid">
+        <div class="saved-card">
+          <div class="saved-image">
+            <img src="./assets/1.jpg" alt="GoPro">
+          </div>
+          <div class="saved-content">
+            <h3>$99.50</h3>
+            <p>GoPro HERO6 4K Action Camera - Black</p>
+            <div class="saved-content-actions">
+              <button class="move-to-cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i> Move to cart
+              </button>
+              <button class="saved-remove-btn">
+                <i class="fa-solid fa-trash-can"></i> Remove
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="saved-card">
+          <div class="saved-image">
+            <img src="./assets/2.jpg" alt="iPhone">
+          </div>
+          <div class="saved-content">
+            <h3>$119.50</h3>
+            <p>iPhone 11 Pro Max 64GB - Space Gray</p>
+            <div class="saved-content-actions">
+              <button class="move-to-cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i> Move to cart
+              </button>
+              <button class="saved-remove-btn">
+                <i class="fa-solid fa-trash-can"></i> Remove
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="saved-card">
+          <div class="saved-image">
+            <img src="./assets/3.jpg" alt="Watch">
+          </div>
+          <div class="saved-content">
+            <h3>$59.00</h3>
+            <p>Xiaomi Mi Smart Band 6 Global Version</p>
+            <div class="saved-content-actions">
+              <button class="move-to-cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i> Move to cart
+              </button>
+              <button class="saved-remove-btn">
+                <i class="fa-solid fa-trash-can"></i> Remove
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="saved-card">
+          <div class="saved-image">
+            <img src="./assets/4.jpg" alt="MacBook">
+          </div>
+          <div class="saved-content">
+            <h3>$899.00</h3>
+            <p>Apple MacBook Air 13-inch Laptop - Silver</p>
+            <div class="saved-content-actions">
+              <button class="move-to-cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i> Move to cart
+              </button>
+              <button class="saved-remove-btn">
+                <i class="fa-solid fa-trash-can"></i> Remove
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="discount-banner">
+    <div class="banner-overlay"></div>
+    <div class="banner-content">
+      <h2>Super discount on more than 100 USD</h2>
+      <p>Have you ever finally just write dummy info</p>
+    </div>
+    <button>Shop now</button>
+  </div>
+
+  <section class="newsletter">
+    <div class="container newsletter-inner">
+      <h2>Subscribe on our newsletter</h2>
+      <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Email">
+        <button>Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-box">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </div>
+          <span>Brand</span>
+        </div>
+        <p>Best information about the companies here but now lorem ipsum is</p>
+        <div class="socials">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin-in"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </div>
+      <div>
+        <h4>About</h4>
+        <a href="#">About Us</a>
+        <a href="#">Find store</a>
+        <a href="#">Categories</a>
+        <a href="#">Blogs</a>
+      </div>
+      <div>
+        <h4>Partnership</h4>
+        <a href="#">About Us</a>
+        <a href="#">Find store</a>
+        <a href="#">Categories</a>
+        <a href="#">Blogs</a>
+      </div>
+      <div>
+        <h4>Information</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Money Refund</a>
+        <a href="#">Shipping</a>
+        <a href="#">Contact us</a>
+      </div>
+      <div>
+        <h4>For users</h4>
+        <a href="#">Login</a>
+        <a href="#">Register</a>
+        <a href="#">Settings</a>
+        <a href="#">My Orders</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2023 Ecommerce.</p>
+        <div>English</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="web-cart.js"></script>
+</body>
+</html>
